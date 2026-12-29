@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+pakto-backend/node_modules/
+
+# Build outputs
+dist/
+pakto-backend/dist/
+src-tauri/target/
+src-tauri/gen/
+
+# Environment & secrets (never commit!)
+.env
+.env.*
+!.env.example
+pakto-backend/.env
+pakto-backend/.env.*
+!pakto-backend/.env.example
+*.pem
+*.key
+
+# Python / Engine artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Local runtime data & SQLite DBs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sock
+
+# Backup archives
+*.tar.gz
+*.tar.gz.enc
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

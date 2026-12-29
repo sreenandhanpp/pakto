@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pakto-engine"
+version = "0.1.0"
+description = "Pakto Local Linux Engine — safe system inspection, package management, development environment backup & restoration"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.7",
+    "psutil>=5.9",
+    "cryptography>=42.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+pakto-engine = "engine.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["engine*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
